@@ -1,8 +1,8 @@
 <nav aria-labelledby="first" class="navbar navbar-expand-md border-bottom py-5">
   <p id="first" class="d-none">Site</p>
   <div class="container">
-    <a class="navbar-brand" href="/">
-      <img alt="The Everyone Store." src="/images/logo.svg" style="width:200px;">
+    <a class="navbar-brand" href="{{ '/' | url }}">
+      <img alt="The Everyone Store." src="{{ '/images/logo.svg' | url }}" style="width:200px;">
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
       aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
@@ -26,7 +26,7 @@
             <span class="visually-hidden">Your </span>Account
           </a>
           <ul id="account" class="dropdown-menu" role="menu" aria-labelledby="your-account">
-            <li role="none"><a role="menuitem" class="dropdown-item" href="/profile">Profile</a></li>
+            <li role="none"><a role="menuitem" class="dropdown-item" href="{{ '/profile/' | url }}">Profile</a></li>
             <li role="none"><a role="menuitem" class="dropdown-item" href="#">Payment Methods</a></li>
           </ul>
         </li>

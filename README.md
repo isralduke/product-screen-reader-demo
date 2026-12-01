@@ -12,4 +12,16 @@ This repo is an eleventy project intended to help designers and developers plan 
 
 **`npm run build`**
 
-> Production build includes minified, autoprefixed CSS
+> Production build includes minified, autoprefixed CSS. HTML, CSS, and images
+> are written to `docs/`, with URLs prefixed by `/product-screen-reader-demo/`
+> for GitHub Pages.
+
+## GitHub Pages
+
+Run `npm run build`, then commit the updated `docs/` directory. In the
+repository's **Settings > Pages**, publish from the `main` branch's `/docs`
+folder.
+
+For local development, use `npm start`, which serves the site at
+`http://localhost:8080/` without the GitHub Pages prefix. Restart the
+development server after changing `.eleventy.js` or package scripts.
