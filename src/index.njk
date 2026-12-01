@@ -5,6 +5,7 @@ hbTrue: true
 ---
 
 <main tabindex="-1" id="main">
+	<div id="liveregion" aria-live="polite" aria-atomic="true" class="visually-hidden"></div>
 	<div class="container-d-grid">
 	{% include 'item-info.njk' %}
 	{% include 'images.njk' %}
@@ -12,7 +13,6 @@ hbTrue: true
     {% include 'tab-content.njk' %}
 	{% include 'off-canvas.njk' %}
     {% include 'toast-product.njk' %}
-	{% include 'modal.njk' %}
 	</div>
 </main>
 {% include 'hr.njk' %}
