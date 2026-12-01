@@ -8,7 +8,9 @@ This repo is an eleventy project intended to help designers and developers plan 
 
 **`npm start`**
 
-> Run 11ty with hot reload at localhost:8080, including reload based on Sass changes
+> Run 11ty with hot reload at localhost:8080, including reload based on Sass
+> changes. Local development writes HTML, CSS, and images to `public/`, so it
+> cannot overwrite the GitHub Pages build in `docs/`.
 
 **`npm run build`**
 
@@ -21,7 +23,8 @@ This repo is an eleventy project intended to help designers and developers plan 
 
 Run `npm run build`, then commit the updated `docs/` directory. In the
 repository's **Settings > Pages**, publish from the `main` branch's `/docs`
-folder.
+folder. Do not publish `public/`: its URLs intentionally omit the repository
+prefix.
 
 For local development, use `npm start`, which serves the site at
 `http://localhost:8080/` without the GitHub Pages prefix. Restart the

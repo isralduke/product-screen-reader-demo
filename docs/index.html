@@ -8,10 +8,10 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
-	<link rel="stylesheet" href="/css/style.css">
-	<link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
+	<link rel="stylesheet" href="/product-screen-reader-demo/css/style.css">
+	<link rel="apple-touch-icon" sizes="180x180" href="/product-screen-reader-demo/images/favicons/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/product-screen-reader-demo/images/favicons/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/product-screen-reader-demo/images/favicons/favicon-16x16.png">
 	<meta name="msapplication-TileColor" content="#da532c">
 	<meta name="theme-color" content="#384b37">
 </head>
@@ -36,8 +36,8 @@
 		<nav aria-labelledby="first" class="navbar navbar-expand-md border-bottom py-5">
   <p id="first" class="d-none">Site</p>
   <div class="container">
-    <a class="navbar-brand" href="/">
-      <img alt="The Everyone Store." src="/images/logo.svg" style="width:200px;">
+    <a class="navbar-brand" href="/product-screen-reader-demo/">
+      <img alt="The Everyone Store." src="/product-screen-reader-demo/images/logo.svg" style="width:200px;">
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
       aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
@@ -61,7 +61,7 @@
             <span class="visually-hidden">Your </span>Account
           </a>
           <ul id="account" class="dropdown-menu" role="menu" aria-labelledby="your-account">
-            <li role="none"><a role="menuitem" class="dropdown-item" href="/profile/">Profile</a></li>
+            <li role="none"><a role="menuitem" class="dropdown-item" href="/product-screen-reader-demo/profile/">Profile</a></li>
             <li role="none"><a role="menuitem" class="dropdown-item" href="#">Payment Methods</a></li>
           </ul>
         </li>
@@ -76,7 +76,7 @@
       <p id="breadcrumb" class="d-none">Breadcrumb</p>
       <ol aria-labelledby="breadcrumb" class="breadcrumb mb-0 py-1">
         <li class="breadcrumb-item">
-          <a href="/">Home</a>
+          <a href="/product-screen-reader-demo/">Home</a>
         </li>
         
         <li class="breadcrumb-item">
@@ -117,26 +117,26 @@
 	<div class="images">
   <div class="row g-1">
     <div class="col-12">
-      <img id="main-img" alt="Miguet scented soap on a bathroom counter." src="/images/product/soap-preview-image-1.jpg" class="img-fluid rounded-top">
+      <img id="main-img" alt="Miguet scented soap on a bathroom counter." src="/product-screen-reader-demo/images/product/soap-preview-image-1.jpg" class="img-fluid rounded-top">
     </div>
     <div class="col-3">
       <button id="img-1" type="button" class="img-btn btn d-block p-0 border-0 bg-transparent w-100" aria-pressed="true">
-        <img alt="Miguet scented soap on a counter top." src="/images/product/soap-preview-image-1.jpg" class="img-fluid rounded-bottom">
+        <img alt="Miguet scented soap on a counter top." src="/product-screen-reader-demo/images/product/soap-preview-image-1.jpg" class="img-fluid rounded-bottom">
       </button>
     </div>
     <div class="col-3">
       <button id="img-2" type="button" class="img-btn btn d-block p-0 border-0 bg-transparent w-100" aria-pressed="false">
-        <img alt="Jasmine scented soap on a counter top." src="/images/product/soap-preview-image-2.jpg" class="img-fluid rounded-bottom">
+        <img alt="Jasmine scented soap on a counter top." src="/product-screen-reader-demo/images/product/soap-preview-image-2.jpg" class="img-fluid rounded-bottom">
       </button>
     </div>
     <div class="col-3">
       <button id="img-3" type="button" class="img-btn btn d-block p-0 border-0 bg-transparent w-100" aria-pressed="false">
-        <img alt="Lotus flower scented soap on a counter top." src="/images/product/soap-preview-image-3.jpg" class="img-fluid rounded-bottom">
+        <img alt="Lotus flower scented soap on a counter top." src="/product-screen-reader-demo/images/product/soap-preview-image-3.jpg" class="img-fluid rounded-bottom">
       </button>
     </div>
     <div class="col-3">
       <button id="img-4" type="button" class="img-btn btn d-block p-0 border-0 bg-transparent w-100" aria-pressed="false">
-        <img alt="Lavender scented soap on a counter top." src="/images/product/soap-preview-image-4.jpg" class="img-fluid rounded-bottom">
+        <img alt="Lavender scented soap on a counter top." src="/product-screen-reader-demo/images/product/soap-preview-image-4.jpg" class="img-fluid rounded-bottom">
       </button>
     </div>
   </div>
@@ -286,7 +286,7 @@
 	<div class="offcanvas-body">
 		<div class="row">
 			<div class="col-12">
-				<img id="cart-img" alt="" src="/images/product/soap-preview-image-1.jpg" class="img-fluid rounded">
+				<img id="cart-img" alt="" src="/product-screen-reader-demo/images/product/soap-preview-image-1.jpg" class="img-fluid rounded">
 			</div>
 		</div>
 		<p class="my-3">Soap Sample Pack has been added to your cart.</p>
@@ -301,7 +301,7 @@
     <div class="toast-container position-fixed top-0 end-0 p-3">
   <div id="liveToast" class="toast bg-info text-white border-0" role="alert" aria-live="assertive" aria-atomic="true">
     <div class="toast-header">
-      <img id="toast-img" alt="" src="/images/product/soap-preview-image-1.jpg" class="img-fluid rounded" style="width:24px; height:24px;">
+      <img id="toast-img" alt="" src="/product-screen-reader-demo/images/product/soap-preview-image-1.jpg" class="img-fluid rounded" style="width:24px; height:24px;">
       <strong class="me-auto">Saved for later.</strong>
       <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
     </div>
@@ -332,31 +332,31 @@
 		<div class="row" role="list" aria-labelledby="related-items">
 			<div class="col-4 col-sm-4 col-md" role="listitem">
         <a href="#" class="d-block">
-          <img src="/images/related/soap-recommendation-preview-image-1.jpg" alt="Coffee Scented Soap in packaging."  class="img-fluid rounded">
+          <img src="/product-screen-reader-demo/images/related/soap-recommendation-preview-image-1.jpg" alt="Coffee Scented Soap in packaging."  class="img-fluid rounded">
           <span class="visually-hidden">Coffee Scented Soap</span>
         </a>
       </div>
       <div class="col-4 col-sm-4 col-md" role="listitem">
         <a href="#" class="d-block">
-          <img src="/images/related/soap-recommendation-preview-image-2.jpg" alt="Green Tea Scented Soap in packaging."  class="img-fluid rounded">
+          <img src="/product-screen-reader-demo/images/related/soap-recommendation-preview-image-2.jpg" alt="Green Tea Scented Soap in packaging."  class="img-fluid rounded">
           <span class="visually-hidden">Green Tea Scented Soap</span>
         </a>
       </div>
       <div class="col-4 col-sm-4 col-md" role="listitem">
         <a href="#" class="d-block">
-          <img src="/images/related/soap-recommendation-preview-image-3.jpg" alt="Camomile Tea Scented Soap in packaging."  class="img-fluid rounded">
+          <img src="/product-screen-reader-demo/images/related/soap-recommendation-preview-image-3.jpg" alt="Camomile Tea Scented Soap in packaging."  class="img-fluid rounded">
           <span class="visually-hidden">Camomile Tea Scented Soap</span>
         </a>
       </div>
       <div class="col-4 col-sm-4 col-md" role="listitem">
         <a href="#" class="d-block">
-          <img src="/images/related/soap-recommendation-preview-image-4.jpg" alt="IPA Beer Scented Soap in packaging."  class="img-fluid rounded">
+          <img src="/product-screen-reader-demo/images/related/soap-recommendation-preview-image-4.jpg" alt="IPA Beer Scented Soap in packaging."  class="img-fluid rounded">
           <span class="visually-hidden">IPA Beer Scented Soap</span>
         </a>
       </div>
       <div class="col-4 col-sm-4 col-md" role="listitem">
         <a href="#" class="d-block">
-          <img src="/images/related/soap-recommendation-preview-image-5.jpg" alt="Porter Beer Scented Soap in packaging."  class="img-fluid rounded">
+          <img src="/product-screen-reader-demo/images/related/soap-recommendation-preview-image-5.jpg" alt="Porter Beer Scented Soap in packaging."  class="img-fluid rounded">
           <span class="visually-hidden">Porter Beer Scented Soap</span>
         </a>
       </div>      
@@ -395,7 +395,7 @@
 			<div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-1.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-1.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">Karen</p>
@@ -416,7 +416,7 @@
       <div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-2.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-2.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">John</p>
@@ -437,7 +437,7 @@
       <div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-3.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-3.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">Deb</p>
@@ -458,7 +458,7 @@
       <div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-4.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-4.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">Ellen</p>
@@ -479,7 +479,7 @@
       <div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-5.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-5.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">Rob</p>
@@ -500,7 +500,7 @@
       <div class="col-12 col-md-6 col-lg-2" role="listitem">
         <div class="row">
           <div class="col-3 col-lg-12">
-            <img alt="" src="/images/reviews/person-6.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
+            <img alt="" src="/product-screen-reader-demo/images/reviews/person-6.jpg" class="img-fluid rounded-circle mb-sm-3 mb-md-0">
           </div>
           <div class="col-9 col-lg-12">
             <p class="h6">Alex</p>
@@ -592,7 +592,7 @@
 				<p id="footer-sections-navigation" class="visually-hidden">Footer Sections Navigation</p>
 				<ul aria-labelledby="footer-sections-navigation" class="list-inline py-2 ms-auto mt-3 mb-2 mb-md-0 border-top">
 					<li class="list-inline-item">
-						<a class="nav-link" href="/profile/">Your Profile</a>
+						<a class="nav-link" href="/product-screen-reader-demo/profile/">Your Profile</a>
 					</li>
 					<li class="list-inline-item">
 						<a class="nav-link" href="#">Your Payment Methods</a>
@@ -604,7 +604,7 @@
 						<a class="nav-link" href="#">Shipping and Return Policy</a>
 					</li>
 					<li class="list-inline-item">
-						<a class="nav-link" href="/sitemap/">Sitemap</a>
+						<a class="nav-link" href="/product-screen-reader-demo/sitemap/">Sitemap</a>
 					</li>
 				</ul>
 			</div>

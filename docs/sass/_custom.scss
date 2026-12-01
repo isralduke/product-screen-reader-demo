@@ -1,0 +1,183 @@
+body {
+  background-color: #f6f5f4;
+  // background-image: url("/images/debut-light.png");
+  // background-repeat: repeat;
+}
+
+.skip-link {
+  @extend .position-fixed;
+  @extend .py-3;
+  @extend .px-4;
+  @extend .bg-white;
+  @extend .text-decoration-none;
+  @extend .fw-bold;
+  transition: $transition-base;
+  border-bottom-right-radius: 1rem;
+  top: 0px; left: -223px;
+  z-index: 1000;
+  &:focus {
+    left: 0;
+  }
+}
+.navbar {
+  background-color: $nav-footer-bg;
+  color: white;
+  .nav-link {
+    color: inherit!important;
+  }
+}
+.navbar-brand {
+  font-weight: 900;
+  font-size: 1.25rem;
+  color: $warning;
+  &:hover, &:active {
+    color: $white;
+  }
+}
+.navbar-toggler {
+  background-color: $warning;
+  color: $link-color;
+}
+hr {
+  border-top-color: fade-out($border-color, .85);
+  opacity: 1;
+}
+.btn {
+  font-weight: $btn-font-weight;
+  text-decoration: none;
+}
+.btn-primary {
+  box-shadow: 0  0.125rem 0 0 fade-out($primary, .75);
+}
+.nav.nav-tabs {
+  .nav-link {
+    font-weight: $btn-font-weight;
+  }
+  .nav-link:hover {
+    border-color: $border-color;
+  }
+  .nav-link.active {
+    background-color: lighten($body-bg, 2%);
+    color: $link-color;
+    border-bottom-color: lighten($body-bg, 2%);
+  }
+}
+.tab-content {
+  background-color: lighten($body-bg, 2%);
+}
+.tab-pane {
+  @extend .p-3;
+}
+.list-group-item {
+  border-right   : none;
+  border-left    : none;
+  &:first-of-type {
+    border-top   : none;
+  }
+  &:last-of-type {
+    border-bottom: none;
+  }
+}
+footer {
+  background-color: $nav-footer-bg;
+  color: $white;
+  h3 {
+    color: $warning!important;
+  }
+  .nav-link, .text-white, .icon-link {
+    color: inherit!important;
+  }
+  .icon-link {
+    @extend .h4;
+  }
+}
+.form-control, .form-select {
+  background-color: $white;
+}
+.list-unstyled, .list-group-item, .list-inline-item {
+  li {
+    &::before {
+      content: '\200b';
+    }
+  }
+}
+.container-d-grid {
+  @extend .container;
+  display              : grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows   : 5;
+  gap                  : 1rem;
+}
+.item-info {
+  grid-column: 1 / span 12;
+  grid-row   : 1;
+}
+.images {
+  grid-column: 1 / span 12;
+  grid-row   : 2;
+}
+.order-form {
+  grid-column: 1 / span 12;
+  grid-row   : 3;
+}
+.more-info {
+  grid-column: 1 / span 12;
+  grid-row   : 4;
+}
+@include media-breakpoint-up(md) {
+    .item-info {
+      grid-column: 6 / span 7;
+      grid-row   : 1;
+    }
+    .images {
+      grid-column: 1 / span 5;
+      grid-row   : 1 / span 5;
+    }
+    .order-form {
+      grid-column: 6 / span 7;
+      grid-row   : 2;
+    }
+    .more-info {
+      grid-column: 6 / span 7;
+      grid-row   : 3;
+    }
+}
+
+.card {
+  @extend .border-0;
+  background-color: lighten($body-bg, 2%);
+}
+.form-control {
+  @extend .mb-3;
+  background-color: $white;
+}
+.dropdown-menu {
+  background-color: lighten(#ffc107, 40%);
+}
+// focus styles
+a, .btn, .form-select, .form-control, .nav-tabs .nav-link, .tab-pane.active, .btn-close {
+  @extend .position-relative;
+  &:focus, &:active {
+    outline: none;
+  }
+  &:focus-visible {
+    box-shadow: none;
+    outline: 4px dashed $primary;
+  }
+}
+.navbar-brand {
+  &:focus, &:active {
+    outline: none;
+  }
+  &:focus-visible {
+    color: $white;
+    outline: 4px dashed $primary;
+  }
+}
+.navbar, footer {
+  a, .btn, .form-control {
+    &:focus-visible {
+      outline-color: $warning;
+    }
+  }
+}

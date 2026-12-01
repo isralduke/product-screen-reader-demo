@@ -4,11 +4,12 @@
   "description": "Featuring absolutely nothing beyond a base HTML5 template and the essential setup to watch and compile your Sass alongside 11ty.",
   "main": "index.html",
   "scripts": {
-    "watch:sass": "sass  --style=expanded --no-source-map --watch src/sass:docs/css",
-    "watch:eleventy": "eleventy --serve",
+    "watch:sass": "sass  --style=expanded --no-source-map --watch src/sass:public/css",
+    "watch:eleventy": "ELEVENTY_PATH_PREFIX=/ eleventy --serve --output=public",
+    "build:sass:dev": "sass  --style=expanded --no-source-map src/sass:public/css",
     "build:sass": "sass  --style=expanded --no-source-map src/sass:docs/css",
     "build:eleventy": "eleventy --pathprefix=/product-screen-reader-demo/",
-    "start": "npm-run-all build:sass --parallel watch:*",
+    "start": "npm-run-all build:sass:dev --parallel watch:*",
     "build": "npm-run-all build:sass build:eleventy"
   },
   "repository": {
