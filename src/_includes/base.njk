@@ -31,11 +31,16 @@
 <script>
 	var myModal = document.getElementById('subscribe')
 	var myInput = document.getElementById('exampleModalLabel')
+	bootstrap.Modal.getOrCreateInstance(myModal, { backdrop: 'static' })
 	myModal.addEventListener('shown.bs.modal', function () {
 		myInput.focus()
 	})
 </script>
 <script>
+  const cartOffcanvas = document.getElementById('offcanvasExample')
+  if (cartOffcanvas) {
+    bootstrap.Offcanvas.getOrCreateInstance(cartOffcanvas, { backdrop: 'static' })
+  }
   const toastTrigger = document.getElementById('liveToastBtn')
   const toastLiveExample = document.getElementById('liveToast')
   if (toastTrigger) {
