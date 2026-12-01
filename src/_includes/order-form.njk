@@ -1,0 +1,38 @@
+<div class="order-form">
+  <form action="doit">
+    <div class="row g-1 mb-3 align-items-end">
+      <div class="col-6 col-sm-4">
+        <div class="form-group">
+          <label for="qty" class="form-label">Quantity</label>
+          <select id="qty" class="form-select" autocomplete="off">
+            <option>Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+      </div>
+      <div class="col-6 col-sm-4">
+        {# Try commenting and uncommenting the two button. #}
+        {# Then try it out in a screenreader such as Narrator or VoiceOver #}
+        {# modal #}
+            {# <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#addToCart">
+              <span class="bi bi-cart-check" aria-hidden="true"></span>
+              Add to Cart
+            </button> #}
+        {# modal end #}
+        {# offcanvas #}
+            <button type="button" class="btn btn-primary w-100" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+              <span class="bi bi-cart-check" aria-hidden="true"></span>
+              Add to Cart
+            </button>
+        {# offcanvas end #}
+      </div>
+      <div class="col-6 col-sm-4 offset-6 offset-sm-0">
+        <button type="button" class="btn btn-link" id="liveToastBtn">Save for later</button>
+      </div>
+    </div>
+  </form>
+</div>

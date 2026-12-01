@@ -1,0 +1,27 @@
+<div class="">
+  <div class="container">
+    <nav aria-labelledby="breadcrumb" class="mb-3">
+      <p id="breadcrumb" class="d-none">Breadcrumb</p>
+      <ol aria-labelledby="breadcrumb" class="breadcrumb mb-0 py-1">
+        <li class="breadcrumb-item">
+          <a href="/">Home</a>
+        </li>
+        {% if title == 'Soap Sample Pack' %}
+        <li class="breadcrumb-item">
+          <a href="#">Health and Beauty</a>
+        </li>
+        <li class="breadcrumb-item active fw-bold" aria-current="page">Soap Sample Pack</li>
+        {% endif %}
+        {%if title == 'Your Profile' %}
+        <li class="breadcrumb-item">
+          <a href="#">Account</a>
+        </li>
+        <li class="breadcrumb-item active fw-bold" aria-current="page">Profile</li>
+        {% endif %}
+        {% if title == 'Site Map' %}
+        <li class="breadcrumb-item active fw-bold" aria-current="page">Sitemap</li>
+        {% endif %}
+      </ol>
+    </nav>
+  </div>
+</div>

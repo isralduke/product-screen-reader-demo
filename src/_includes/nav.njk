@@ -1,0 +1,36 @@
+<nav aria-labelledby="first" class="navbar navbar-expand-md border-bottom py-5">
+  <p id="first" class="d-none">Site</p>
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <img alt="The Everyone Store." src="/images/logo.svg" style="width:200px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+      aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <p id="main-navigation" class="visually-hidden">Main Navigation</p>
+      <ul aria-labelledby="main-navigation" class="navbar-nav ms-auto mb-2 mb-md-0">
+        <li class="nav-item">
+          <a class="nav-link {% if hbTrue %}active fw-bold{% endif %}" {% if hbTrue %}aria-current="page"{% endif %} href="#">Health and Beauty</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home Furnishings</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Dining</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle {% if profile %}active fw-bold{% endif %}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" {% if profile %}aria-current="page"{% endif %} aria-haspopup="true" aria-controls="account" id="your-account">
+            <span class="bi-icon bi-person-fill" aria-hidden="true"></span>
+            <span class="visually-hidden">Your </span>Account
+          </a>
+          <ul id="account" class="dropdown-menu" role="menu" aria-labelledby="your-account">
+            <li role="none"><a role="menuitem" class="dropdown-item" href="/profile">Profile</a></li>
+            <li role="none"><a role="menuitem" class="dropdown-item" href="#">Payment Methods</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

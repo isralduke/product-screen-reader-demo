@@ -1,0 +1,122 @@
+---
+layout: base.njk
+title: Your Profile
+profile: true
+---
+
+<main id="main">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 mb-3">
+        <h1><span class="bi bi-person-circle" aria-hidden="true"></span> Your Profile</h1>
+      </div>
+    </div>
+    <div class="row g-5">
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h5"><span class="bi bi-person-vcard" aria-hidden="true"></span> Personal Info</h2>
+            <div class="form-group">
+              <label for="name-first">First Name</label>
+              <input id="name-first" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="name-middle">Middle Name or Names</label>
+              <input id="name-middle" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="name-last">Last Name or Family Name</label>
+              <input id="name-last" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="email-address">Email Address</label>
+              <input id="email-address" type="email" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="phone-number">Phone Number</label>
+              <input id="phone-number" type="tel" class="form-control">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h5"><span class="bi bi-credit-card" aria-hidden="true"></span> Payment Information</h2>
+            <div class="form-group">
+              <label for="card-number">Debit or Credit Card Number</label>
+              <input id="card-number" type="tel" class="form-control">
+            </div>
+            <div class="form-group w-50">
+              <label for="card-security-number">Card Security Number</label>
+              <input id="card-security-number" type="tel" class="form-control">
+            </div>
+            <div class="form-group w-50">
+              <label for="card-expiration-date">Card Expiration Date</label>
+              <input id="card-expiration-date" type="date" class="form-control">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h5"><span class="bi bi-signpost" aria-hidden="true"></span> Billing Address</h2>
+            <div class="form-group">
+              <label for="billing-address-1">Address 1</label>
+              <input id="billing-address-1" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="billing-address-2">Address 2</label>
+              <input id="billing-address-2" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="zip-code">Zip Code</label>
+              <input id="zip-code" type="tel" class="form-control w-50">
+            </div>
+            <p>Do you want the billing and shipping address to be the same?</p>
+            <div class="form-group">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                <label class="form-check-label" for="flexRadioDefault1">
+                  Use the same address for billing and shipping
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked>
+                <label class="form-check-label" for="flexRadioDefault2">
+                  Use different billing and shipping addresses
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h2 class="h5"><span class="bi bi-truck" aria-hidden="true"></span> Shipping Address</h2>
+            <div class="form-group">
+              <label for="billing-address-1">Address 1</label>
+              <input id="billing-address-1" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="billing-address-2">Address 2</label>
+              <input id="billing-address-2" type="text" class="form-control">
+            </div>
+            <div class="form-group">
+              <label for="zip-code">Zip Code</label>
+              <input id="zip-code" type="tel" class="form-control w-50">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-3">
+      <div class="col-12">
+        <button type="button" class="btn btn-primary" id="liveToastBtn">Update my profile</button>
+        {% include 'toast-profile.njk' %}
+      </div>
+    </div>
+  </div>
+</main>

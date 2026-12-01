@@ -1,0 +1,16 @@
+$font-family-sans-serif:      'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !default;
+
+$body-bg      : #f6f5f4;
+$body-color   : #331800;
+$border-color : #a48469;
+$border-width : 2px;
+$primary      : #a95309;
+$link-color   : #a95309;
+$nav-footer-bg: #384b37;
+$info         : #0d6efd;
+
+$btn-font-weight: 700;
+$headings-font-weight:        900 !default;
+$nav-pills-link-active-color: $body-color;
+
+$list-group-border-color: fade-out($border-color, .85);
