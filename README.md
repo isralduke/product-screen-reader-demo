@@ -12,7 +12,8 @@ This repo is an eleventy project intended to help designers and developers plan 
 
 **`npm run build`**
 
-> Production build includes minified, autoprefixed CSS. HTML, CSS, and images
+> Production build includes expanded, unminified CSS compiled by Sass, without
+> the previous Lightning CSS minification and autoprefixing step. HTML, CSS, and images
 > are written to `docs/`, with URLs prefixed by `/product-screen-reader-demo/`
 > for GitHub Pages.
 
